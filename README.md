@@ -10,6 +10,10 @@ Escolha uma rotina repetitiva. Questione o que ela precisa entregar, elimine o q
 
 O método dos cinco passos é descrito por Walter Isaacson na biografia *Elon Musk*. Neste kit, a escada INEMA AL1–AL5 orienta a escolha da autonomia. O roteiro e a ficha de prontidão são a nossa aplicação prática.
 
+🎬 Vídeos do projeto
+
+- Dá para copiar o método de Elon Musk? · [Assistir ao Short](https://www.youtube.com/shorts/8Cb0Nq9mjC0)
+
 ## O processo, do início ao fim
 
 1. **Você** escolhe uma rotina e descreve sua finalidade, as etapas atuais, o tempo e o que acontece quando ela falha.
