@@ -1,0 +1,23 @@
+{
+  "rotina": "",
+  "responsavel": "",
+  "nivel_proposto": "AL5",
+  "exige_aprovacao_previa": true,
+  "limite_operacional": "",
+  "etapas": {
+    "questionar": "",
+    "eliminar": "",
+    "simplificar": "",
+    "acelerar": "",
+    "automatizar": ""
+  },
+  "controles": {
+    "observabilidade": "",
+    "recuperacao": "",
+    "aprendizado": "",
+    "validacao_independente": "",
+    "quarentena": "",
+    "reversao": "",
+    "revisao_utilidade": ""
+  }
+}

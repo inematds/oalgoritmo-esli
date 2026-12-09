@@ -1,0 +1,42 @@
+# O Algoritmo de Elon Musk · Kit Antes do AL5
+
+![Por que você automatiza isso?](guia/assets/banner.jpg)
+
+[Guia](https://inematds.github.io/oalgoritmo-esli/guia/) · [English](README.en.md) · [Español](README.es.md) · [Playbook](PLAYBOOK.md) · [Agente](agente/AGENTE.md)
+
+🎬 Vídeo em produção para o canal INEMA TDS.
+
+Escolha uma rotina repetitiva. Questione o que ela precisa entregar, elimine o que perdeu a função, simplifique o restante, meça o ganho e só então avalie a automação. O agente **Antes do AL5** conduz essa conversa e ajuda você a registrar evidências antes de delegar a operação.
+
+O método dos cinco passos é descrito por Walter Isaacson na biografia *Elon Musk*. Neste kit, a escada INEMA AL1–AL5 orienta a escolha da autonomia. O roteiro e a ficha de prontidão são a nossa aplicação prática.
+
+## O processo, do início ao fim
+
+1. **Você** escolhe uma rotina e descreve sua finalidade, as etapas atuais, o tempo e o que acontece quando ela falha.
+2. **Você e a IA** abrem [o agente](agente/AGENTE.md), colam o texto no chat e percorrem os cinco passos. No Claude Code, peça para chamar `@agent-antes-do-al5`. No Codex, abra o projeto e use `$antes-do-al5` após iniciar uma sessão que carregue as skills do repositório.
+3. **Você** testa uma mudança em cópia, mede o tempo e os erros e preenche a [ficha](kit/ficha.json) com os resultados observados. Preserve exigências obrigatórias e tenha como restaurar a rotina anterior.
+4. **O script** roda `python3 kit/verificar.py minha-ficha.local.json` e mostra as pendências da proposta.
+5. **A pessoa responsável** valida as evidências, define permissões e autoriza o nível. Com risco que exige aprovação anterior ao efeito, mantenha a ação em até AL3.
+
+## Instalação técnica
+
+O verificador usa Python 3.10+ e a biblioteca padrão. Os comandos foram testados no Linux, com Python 3.12. O kit local tem custo zero. Para a conversa, use o chat ou assistente ao qual já tem acesso.
+
+```sh
+git clone https://github.com/inematds/oalgoritmo-esli.git
+cd oalgoritmo-esli
+python3 -m unittest discover -s testes
+python3 kit/verificar.py kit/casos/relatorio-completo.json
+python3 kit/verificar.py kit/casos/relatorio-pendente.json
+cp kit/ficha.json minha-ficha.local.json
+```
+
+O verificador confere se os campos obrigatórios estão preenchidos e respeita a declaração de aprovação prévia. A pessoa responsável valida a qualidade da evidência, a ordem das etapas e a autorização externa. Código de saída `0` indica ficha encaminhável ou AL5 fora do escopo, `1` indica pendência ou exigência de aprovação prévia, e `2` indica entrada inválida. Os casos do relatório são fictícios.
+
+## Aprendizado e lições
+
+- Se o resultado deixou de ser útil, a conclusão pode ser aposentar a rotina. Registre quem aprovou e o que faria você restaurá-la.
+- A heurística de 10% trata da possibilidade de recuperar etapas removidas. Preserve controles obrigatórios e valide hipóteses em ambiente controlado.
+- A revisão de AL5 continua depois da entrega. Guarde o alerta, a forma de recuperação, a checagem independente, a prova da reversão e a data para reavaliar a utilidade.
+
+O [playbook](PLAYBOOK.md) explica como reconstruir e adaptar o protocolo.

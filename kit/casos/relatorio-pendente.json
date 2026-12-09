@@ -1,0 +1,23 @@
+{
+  "rotina": "Relatório interno semanal (exercício fictício)",
+  "responsavel": "Responsável pelo relatório",
+  "nivel_proposto": "AL5",
+  "exige_aprovacao_previa": false,
+  "limite_operacional": "Ler apenas a base de testes e escrever rascunho na pasta interna; parar ao faltar a base.",
+  "etapas": {
+    "questionar": "Simulação 01: destinatária precisa dos totais e da lista de pendências.",
+    "eliminar": "Simulação 02: a cópia sem a planilha duplicada passou na conferência.",
+    "simplificar": "Simulação 03: modelo único conferido com as duas saídas esperadas.",
+    "acelerar": "Simulação 04: em três execuções fictícias, mediana 15 → 9 min, 0 divergências.",
+    "automatizar": "Simulação 05: agente gerou rascunho em pasta de teste; nenhum envio externo."
+  },
+  "controles": {
+    "observabilidade": "Simulação 06: log e alerta de fonte indisponível.",
+    "recuperacao": "Simulação 07: duas tentativas, pausa e aviso ao responsável.",
+    "aprendizado": "Simulação 08: falha de fonte registrada e caso de regressão incluído.",
+    "validacao_independente": "Simulação 09: outra pessoa conciliou totais com a base.",
+    "quarentena": "Simulação 10: execuções em cópia com dados fictícios.",
+    "reversao": "",
+    "revisao_utilidade": "Simulação 12: revisão após quatro ciclos pela responsável; retirar se o relatório ficar sem destinatário."
+  }
+}

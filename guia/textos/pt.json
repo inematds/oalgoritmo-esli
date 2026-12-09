@@ -1,0 +1,114 @@
+{
+  "name": "O Algoritmo de Elon Musk",
+  "beats": [
+    "Você repete a rotina.",
+    "Alguém ainda usa isso?",
+    "Automatize só o necessário."
+  ],
+  "lead": "Antes de dar a um agente o trabalho que toma sua sexta-feira, descubra o que você pode tirar dele. Aplique o Algoritmo de Elon Musk a uma rotina real e decida quanta autonomia faz sentido.",
+  "start": "Copiar o pedido e começar",
+  "method": "O método",
+  "watch": "Vídeo",
+  "facts": [
+    "Kit gratuito",
+    "Comece no chat que você usa",
+    "Ficha e verificador incluídos"
+  ],
+  "summary": "Em uma frase",
+  "summaryText": "Escolha uma rotina e use o agente Antes do AL5 para descobrir o que você pode tirar dela. AL5 é o nível em que o agente opera e chama você nas exceções. Use a ficha para reunir evidências e decidir, com a pessoa responsável, até onde delegar.",
+  "audience": "Para quem",
+  "audiences": [
+    [
+      "Você repete tarefas no trabalho",
+      "Revise uma planilha, checagem ou relatório que volta toda semana."
+    ],
+    [
+      "Você está montando um agente",
+      "Escolha a autonomia a partir do processo testado e do impacto de uma falha."
+    ]
+  ],
+  "how": "Como funciona",
+  "howTitle": "A ordem muda o que você constrói",
+  "steps": [
+    [
+      "Questionar",
+      "Você + agente",
+      "Descubra quem usa a saída e para decidir o quê. Confirme com essa pessoa o que precisa ser preservado."
+    ],
+    [
+      "Eliminar",
+      "Você",
+      "Retire uma duplicação numa cópia. Combine como recuperar a etapa se ela fizer falta."
+    ],
+    [
+      "Simplificar e otimizar",
+      "Você + agente",
+      "Mantenha uma fonte e um modelo. Confira o resultado e as exceções que ainda precisam de atenção."
+    ],
+    [
+      "Acelerar",
+      "Você",
+      "Cronometre antes e depois em condições parecidas e confira se o número de erros se mantém aceitável."
+    ],
+    [
+      "Automatizar",
+      "Você + agente",
+      "Escolha o menor nível de autonomia que atende à rotina; mantenha aprovação humana antes de uma ação sensível."
+    ]
+  ],
+  "levels": "A escada AL1–AL5",
+  "levelTitle": "Quem faz e quando você entra",
+  "levelIntro": "AL é o nível de automação. Os cinco passos revisam a rotina. A escada indica como você quer operar o que sobrou.",
+  "levelRows": [
+    "Você faz tudo.",
+    "A IA ajuda e você conduz.",
+    "A IA faz e você aprova antes da ação valer.",
+    "A IA entrega e você confere depois.",
+    "O agente opera dentro de limites, vigia falhas e chama você nas exceções."
+  ],
+  "issues": "Questões importantes",
+  "questions": [
+    [
+      "O que precisa existir antes de AL5?",
+      "Registre a prova de cada passo. Teste logs e alerta, recuperação limitada, registro de falhas e correções, checagem independente, teste em cópia, retorno ao modo anterior e data para reavaliar a utilidade."
+    ],
+    [
+      "Tenho de repor 10% do que removi?",
+      "Musk usa esse número como heurística para detectar excesso de cautela. Você pode testar uma retirada reversível e restaurar a etapa se houver evidência de que faz falta. Controles obrigatórios ficam de pé."
+    ],
+    [
+      "E se o processo inteiro perdeu a função?",
+      "Valide isso com quem responde pelo processo e proponha encerrar a rotina. Combine o que faria você restaurá-la."
+    ]
+  ],
+  "needs": "Antes de começar",
+  "needsText": "Use o chat que você já tem e descreva uma rotina sem dados pessoais. O material é grátis. As instruções do kit mostram como usar o verificador local. A pessoa responsável decide sobre testes, permissões e uso em produção.",
+  "practice": "Na prática",
+  "practiceTitle": "Aplique à sua próxima rotina",
+  "practiceSteps": [
+    "Escolha uma rotina e anote o resultado que alguém espera receber.",
+    "Baixe o agente e cole o conteúdo no seu chat. Depois, copie o pedido abaixo e troque o exemplo pela sua rotina.",
+    "Valide a proposta com o responsável e teste uma única mudança que você pode desfazer."
+  ],
+  "agent": "Baixar o agente (PT)",
+  "docs": "Instruções do kit",
+  "playbook": "Construir do zero (playbook)",
+  "prompt": "Revise comigo esta rotina com o agente Antes do AL5. Minha rotina é um relatório semanal que cruza duas planilhas com os mesmos totais. Descubra quem usa o resultado, aplique os cinco passos em ordem e proponha um teste reversível. Diga o que ainda falta medir e que nível de autonomia recomenda.",
+  "copy": "Copiar pedido",
+  "copied": "Pedido copiado.",
+  "copyFail": "Selecione e copie o texto acima.",
+  "videoPending": "O explicativo sobre o kit está em produção para o canal INEMA TDS.",
+  "proof": "Teste do kit",
+  "proofText": "Seis testes locais passaram em 8 de dezembro de 2026. No exercício fictício do relatório semanal, a ficha sem prova de restauração aponta exatamente esse item. A ficha completa segue para avaliação do responsável.",
+  "example": "Ver a ficha do exercício (PT)",
+  "close": "Qual etapa toma tempo toda semana e ninguém mais sabe por quê?",
+  "free": "O kit está grátis no inema.club, direto na internet.",
+  "theme": "Alternar tema",
+  "heroAlt": "Bloco de metal retirado de uma rota de trabalho que continua iluminada.",
+  "closeAlt": "Lupa, bloco removido, dois blocos unidos, cronômetro, engrenagem e escudo.",
+  "sourceLabel": "O método na biografia de Walter Isaacson",
+  "source2Label": "Musk descreve a ordem e a heurística na entrevista",
+  "portalTitle": "oalgoritmo-esli — Revise sua rotina antes de automatizar",
+  "portalDesc": "Aplique os cinco passos do Algoritmo de Elon Musk e reúna evidências antes de delegar uma rotina a um agente.",
+  "bannerAlt": "Por que você automatiza isso? O Algoritmo de Elon Musk."
+}
