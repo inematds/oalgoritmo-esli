@@ -10,7 +10,7 @@ Choose a repetitive workflow. Question what it needs to deliver, remove steps th
 
 Walter Isaacson describes the five-step method in his biography *Elon Musk*. In this kit, INEMA’s AL1–AL5 scale helps you choose the level of autonomy. The walkthrough and readiness checklist show how we apply the method in practice.
 
-🎬 Project videos
+🎬 Project videos (in Portuguese)
 
 - Can you copy Elon Musk’s method? · [Watch the Short](https://www.youtube.com/shorts/8Cb0Nq9mjC0)
 

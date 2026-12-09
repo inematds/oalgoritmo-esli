@@ -10,7 +10,7 @@ Elige una rutina repetitiva. Cuestiona qué debe entregar, elimina lo que ya no 
 
 Walter Isaacson describe el método de los cinco pasos en la biografía *Elon Musk*. En este kit, la escala INEMA AL1–AL5 te orienta al elegir el nivel de autonomía. La guía de conversación y la ficha de preparación son nuestra aplicación práctica del método.
 
-🎬 Videos del proyecto
+🎬 Videos del proyecto (en portugués)
 
 - ¿Se puede copiar el método de Elon Musk? · [Ver el Short](https://www.youtube.com/shorts/8Cb0Nq9mjC0)
 
