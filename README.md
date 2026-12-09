@@ -6,7 +6,7 @@
 
 🎬 Vídeo em produção para o canal INEMA TDS.
 
-Escolha uma rotina repetitiva. Questione o que ela precisa entregar, elimine o que perdeu a função, simplifique o restante, meça o ganho e só então avalie a automação. O agente **Antes do AL5** conduz essa conversa e ajuda você a registrar evidências antes de delegar a operação.
+O Antes do AL5 é um kit de auditoria para quem quer decidir o que eliminar, simplificar ou automatizar em um projeto ou uma rotina. Você informa o que quer revisar. No Claude Code, o agente `@agent-antes-do-al5` conduz a auditoria. No Codex, a skill `$antes-do-al5` aplica o mesmo roteiro. Você registra o nível proposto e as evidências dos testes na ficha. Para AL5, quando o agente opera com autonomia e dentro de limites definidos, o script `kit/verificar.py` aponta campos de evidência pendentes. Se você informar na ficha que uma ação exige aprovação prévia, o script avisa quando o nível proposto é alto demais. A pessoa responsável confere as evidências e decide o que pode ser delegado.
 
 O método dos cinco passos é descrito por Walter Isaacson na biografia *Elon Musk*. Neste kit, a escada INEMA AL1–AL5 orienta a escolha da autonomia. O roteiro e a ficha de prontidão são a nossa aplicação prática.
 

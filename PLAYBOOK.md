@@ -1,6 +1,6 @@
 # Playbook · Antes do AL5
 
-Você monta uma revisão repetível para decidir se uma rotina deve sair, ficar mais simples, receber assistência ou seguir para avaliação de autonomia.
+O Antes do AL5 é um kit de auditoria para quem quer decidir o que eliminar, simplificar ou automatizar em um projeto ou uma rotina. Você informa o que quer revisar. No Claude Code, o agente `@agent-antes-do-al5` conduz a auditoria. No Codex, a skill `$antes-do-al5` aplica o mesmo roteiro. Você registra o nível proposto e as evidências dos testes na ficha. Para AL5, quando o agente opera com autonomia e dentro de limites definidos, o script `kit/verificar.py` aponta campos de evidência pendentes. Se você informar na ficha que uma ação exige aprovação prévia, o script avisa quando o nível proposto é alto demais. A pessoa responsável confere as evidências e decide o que pode ser delegado.
 
 ```mermaid
 flowchart LR

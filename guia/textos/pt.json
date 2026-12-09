@@ -15,7 +15,7 @@
     "Ficha e verificador incluídos"
   ],
   "summary": "Em uma frase",
-  "summaryText": "Escolha uma rotina e use o agente Antes do AL5 para descobrir o que você pode tirar dela. AL5 é o nível em que o agente opera e chama você nas exceções. Use a ficha para reunir evidências e decidir, com a pessoa responsável, até onde delegar.",
+  "summaryText": "Use o kit Antes do AL5 para decidir o que eliminar, simplificar ou automatizar no seu projeto. O agente no Claude Code e a skill no Codex conduzem a mesma revisão. Você testa as mudanças e registra os resultados na ficha. Se a proposta for deixar o agente operar a rotina com autonomia (AL5), o verificador aponta evidências que faltam preencher. A pessoa responsável confere os testes e decide até onde delegar.",
   "audience": "Para quem",
   "audiences": [
     [

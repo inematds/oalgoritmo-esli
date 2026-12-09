@@ -1,6 +1,6 @@
 # Playbook · Before AL5
 
-Set up a repeatable review to decide whether to remove a routine, simplify it, use assistance, or assess it for autonomy.
+Antes do AL5 is an audit kit for anyone who wants to decide what to eliminate, simplify, or automate in a project or routine. You specify what you want to review. In Claude Code, the `@agent-antes-do-al5` agent guides you through the audit. In Codex, the `$antes-do-al5` skill follows the same steps. You record the proposed level and the test evidence in the worksheet. For AL5, where the agent operates autonomously within defined limits, the `kit/verificar.py` script flags incomplete evidence fields. If you record that an action requires prior approval, the script warns you when the proposed level is too high. The person responsible reviews the evidence and decides what can be delegated.
 
 ```mermaid
 flowchart LR

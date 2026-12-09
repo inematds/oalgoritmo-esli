@@ -15,7 +15,7 @@
     "Worksheet and checker included"
   ],
   "summary": "In one sentence",
-  "summaryText": "Choose a routine and use the Antes do AL5 agent to find out which parts you can remove. At AL5, the agent handles the routine and asks for your help when exceptions arise. Use the worksheet to gather evidence and decide, together with the person responsible, how much to delegate.",
+  "summaryText": "Use the Antes do AL5 kit to decide what to eliminate, simplify, or automate in your project. The agent in Claude Code and the skill in Codex guide you through the same review. You test the changes and record the results in the worksheet. If you propose letting the agent run the routine autonomously (AL5), the checker shows what evidence still needs to be entered. The person responsible reviews the tests and decides how much to delegate.",
   "audience": "Who it’s for",
   "audiences": [
     [

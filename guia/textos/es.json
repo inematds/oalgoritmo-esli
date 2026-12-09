@@ -15,7 +15,7 @@
     "Ficha y verificador incluidos"
   ],
   "summary": "En una frase",
-  "summaryText": "Elige una rutina y usa el agente Antes do AL5 para descubrir qué puedes eliminar de ella. AL5 es el nivel en el que el agente opera y recurre a ti cuando surge una excepción. Usa la ficha para reunir evidencia y decidir, junto con la persona responsable, hasta dónde delegar.",
+  "summaryText": "Usa el kit Antes do AL5 para decidir qué eliminar, simplificar o automatizar en tu proyecto. El agente en Claude Code y la skill en Codex te guían por la misma revisión. Pruebas los cambios y registras los resultados en la ficha. Si propones dejar que el agente gestione la rutina con autonomía (AL5), el verificador indica qué evidencias faltan por registrar. La persona responsable revisa las pruebas y decide hasta dónde delegar.",
   "audience": "¿Para quién es?",
   "audiences": [
     [

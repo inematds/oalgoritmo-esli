@@ -6,7 +6,7 @@
 
 🎬 A video for the INEMA TDS channel is in production.
 
-Choose a repetitive workflow. Question what it needs to deliver, remove steps that no longer serve a purpose, simplify what remains, measure the improvement and only then consider automation. The **Before AL5** agent guides you through this conversation and helps you document evidence before delegating the work.
+Antes do AL5 is an audit kit for anyone who wants to decide what to eliminate, simplify, or automate in a project or routine. You specify what you want to review. In Claude Code, the `@agent-antes-do-al5` agent guides you through the audit. In Codex, the `$antes-do-al5` skill follows the same steps. You record the proposed level and the test evidence in the worksheet. For AL5, where the agent operates autonomously within defined limits, the `kit/verificar.py` script flags incomplete evidence fields. If you record that an action requires prior approval, the script warns you when the proposed level is too high. The person responsible reviews the evidence and decides what can be delegated.
 
 Walter Isaacson describes the five-step method in his biography *Elon Musk*. In this kit, INEMA’s AL1–AL5 scale helps you choose the level of autonomy. The walkthrough and readiness checklist show how we apply the method in practice.
 
