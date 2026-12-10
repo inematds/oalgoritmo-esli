@@ -1,133 +1,569 @@
-<!doctype html>
+<!DOCTYPE html>
+<!--
+  English guide to the "Antes do AL5" kit (oalgoritmo-esli repository). Other versions: ../ and ../es/.
+  Guide standard v2, confere-link template. Sources: README, agente/AGENTE.md, kit/, and testes/ in the repository.
+-->
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elon Musk’s Algorithm · INEMA</title>
-<meta name="description" content="Before handing an agent the work that takes up your Friday, find out what you can cut from the routine. Apply Elon Musk’s Algorithm to a real workflow and decide how much autonomy makes sense.">
-<meta property="og:title" content="Elon Musk’s Algorithm">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antes do AL5 — You repeat a routine: cut what nobody uses, then automate</title>
+<meta name="description" content="A free kit from INEMA. Before handing a routine over to an AI agent, review it with the five steps of Elon Musk's algorithm. Question, eliminate, simplify, speed up, and only then automate at the level of autonomy that fits your routine.">
+<meta property="og:title" content="Antes do AL5 — Cut what nobody uses before you automate">
+<meta property="og:description" content="Review your routine before you automate it. The kit is free and available online at inema.club.">
 <meta property="og:image" content="https://inematds.github.io/oalgoritmo-esli/guia/assets/banner-en.jpg">
-<link rel="canonical" href="https://inematds.github.io/oalgoritmo-esli/guia/en/"><link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/oalgoritmo-esli/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/oalgoritmo-esli/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/oalgoritmo-esli/guia/es/">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@600;800&display=swap">
-<style>:root{color-scheme:dark;--bg:#0c0c10;--card:#16161e;--line:#30303a;--text:#f3f2f0;--muted:#b8b7c1;--accent:#facc15;--link:#facc15;--button:#1a1206;--sky:#38bdf8;--max:1136px}
-body.light{color-scheme:light;--bg:#f6f7f9;--card:#fff;--line:#dadce4;--text:#1a1a22;--muted:#53535f;--link:#854d0e;--sky:#0369a1}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 Inter,system-ui,sans-serif}
-h1,h2,h3,strong,.brand,.button{font-family:Sora,system-ui,sans-serif}
-h1,h2,h3{line-height:1.15;margin:0}
-h2{font-size:clamp(1.65rem,3vw,2.6rem);max-width:27ch}
-p{max-width:68ch}
-a{color:var(--link);text-underline-offset:.23em}
-:focus-visible{outline:2px solid var(--link);outline-offset:4px}
-img{display:block;width:100%;height:auto}
-.wrap{width:min(var(--max),calc(100% - 40px));margin-inline:auto}
-.top{border-bottom:1px solid var(--line)}
-.top .wrap,.nav-group,.cta{display:flex;align-items:center;flex-wrap:wrap;gap:13px}
-.top .wrap{justify-content:space-between;min-height:62px;padding-block:8px}
-.top a{text-decoration:none}
-.brand{color:var(--sky);font-weight:800}
-.nav-group{font-size:.82rem}
-.nav-group a{color:var(--muted);padding:.2em}
-.nav-group [aria-current]{color:var(--text);border-bottom:2px solid var(--link)}
-.toggle{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:.2em .6em;color:var(--text);background:var(--card)}
-.hero{display:grid;grid-template-columns:1.06fr 1fr;gap:23px 40px;padding-block:50px 52px;align-items:start}
-.eyebrow,.section-label{display:block;color:var(--link);font:800 .87rem/1.4 Sora,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
-h1{margin-top:13px;font-size:clamp(1.8rem,3vw,2.3rem);letter-spacing:-.04em}
-h1 span{display:block}
-h1 span:last-child{color:var(--link)}
-.hero p{color:var(--muted);margin-bottom:0}
-figure{margin:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--card)}
-.hero figure{box-shadow:0 24px 48px -29px #000}
-.cta{align-items:stretch}
-.button{background:var(--accent);color:var(--button);border:1px solid var(--accent);border-radius:10px;display:inline-flex;align-items:center;text-decoration:none;padding:.7em .95em;font-size:.95rem;font-weight:800;cursor:pointer}
-.button.ghost{background:transparent;border-color:var(--line);color:var(--text)}
-.facts{margin:14px 0 0;padding:0;list-style:none;display:flex;gap:7px 15px;flex-wrap:wrap;font-size:.86rem;color:var(--muted)}
-.facts li::before{content:'✓ ';color:var(--link)}
-section{border-top:1px solid var(--line);padding-block:40px}
-section .section-label{margin-bottom:12px}
-.section-label::after{content:'';display:block;width:42px;height:2px;background:var(--accent);margin-top:8px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
-.card,.prompt{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:20px}
-.card p,.prompt p{margin:.55em 0 0}
-.grade{max-width:640px;margin-block:23px}
-.steps{list-style:none;padding:0;counter-reset:steps}
-.steps li{counter-increment:steps;display:grid;grid-template-columns:2.45rem minmax(0,1fr);gap:15px;border-top:1px solid var(--line);padding:17px 0}
-.steps li::before{content:counter(steps, decimal-leading-zero);color:var(--link);font:800 1rem/1.5 Sora,system-ui}
-.steps p{margin:.3em 0 0}
-.who{font-size:.82em;color:var(--muted)}
-.levels{margin:20px 0 0}
-.levels div{display:grid;grid-template-columns:4.1rem 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
-.levels dt{font-weight:800;color:var(--link)}
-.levels dd{margin:0}
-details{border-bottom:1px solid var(--line);padding:13px 0}
-summary{cursor:pointer;font-weight:700}
-.prompt{margin:15px 0;max-width:74ch}
-.prompt button{margin-top:15px}
-.copy-state{min-height:1.5em;margin:0;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:24px 0 34px;font-size:.87rem}
-.video-frame{display:block;width:100%;max-width:820px;aspect-ratio:16/9;border:0}
-@media(max-width:740px){.hero{grid-template-columns:1fr;padding-block:32px 39px;gap:18px}.actions{grid-row:2}.hero .hero-banner{grid-row:3}section{padding-block:31px}.grid{grid-template-columns:1fr}}
-@media(max-width:460px){.wrap{width:calc(100% - 28px)}.top .wrap{gap:5px}.section-nav{display:none}.cta{gap:8px}.button{font-size:.88rem}}
+<link rel="canonical" href="https://inematds.github.io/oalgoritmo-esli/guia/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/oalgoritmo-esli/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/oalgoritmo-esli/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/oalgoritmo-esli/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px;max-width:860px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* a escada AL1–AL5 */
+  .escada{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end}
+  .degrau{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px;display:flex;flex-direction:column;gap:8px}
+  .degrau b{font:800 1.6rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .degrau span{font-size:.95rem;color:var(--mut)}
+  .degrau:nth-child(1){min-height:150px}.degrau:nth-child(2){min-height:180px}.degrau:nth-child(3){min-height:210px}.degrau:nth-child(4){min-height:240px}
+  .degrau:nth-child(5){min-height:270px;border-color:var(--fill)}
+  .tabela-wrap{overflow-x:auto;margin-top:40px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:1180px){ .menu{display:none} }
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .escada{grid-template-columns:1fr;align-items:stretch}
+    .degrau:nth-child(n){min-height:0}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .pedido-barra .btn{width:100%}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
 </style>
 </head>
 <body>
-<nav class="top"><div class="wrap">
-<a class="brand" href="https://inema.club/">INEMA.CLUB</a>
-<div class="nav-group"><a href="https://inema.pro/">PRO</a><a class="section-nav" href="#passos">The method</a><a class="section-nav" href="#video">Video</a><a href=".././" lang="pt">PT</a> <a href="../en/" lang="en" aria-current="page">EN</a> <a href="../es/" lang="es">ES</a><button id="theme" class="toggle" aria-label="Switch theme" type="button">◐</button></div>
-</div></nav>
-<main class="wrap">
-<header class="hero">
-<div><strong class="eyebrow">Elon Musk’s Algorithm</strong><h1><span>You repeat the same routine.</span><span>Does anyone still use this?</span><span>Automate only what’s necessary.</span></h1><p>Before handing an agent the work that takes up your Friday, find out what you can cut from the routine. Apply Elon Musk’s Algorithm to a real workflow and decide how much autonomy makes sense.</p></div>
-<figure class="hero-banner"><img src="../assets/banner-en.jpg" width="1280" height="720" alt="Why are you automating this? Elon Musk’s Algorithm."></figure>
-<div class="actions"><div class="cta"><a class="button" href="#comecar" data-copy>Copy the prompt and get started</a><a class="button ghost" href="#video">Video</a></div><ul class="facts"><li>Free kit</li><li>Start with the chat you already use</li><li>Worksheet and checker included</li></ul></div>
-<figure><img src="../assets/hero.jpg" width="1280" height="720" alt="A metal block removed from a workflow path that remains lit."></figure>
-</header>
-<section id="resumo"><h2 class="section-label">In one sentence</h2><p>Use the Antes do AL5 kit to decide what to eliminate, simplify, or automate in your project. The agent in Claude Code and the skill in Codex guide you through the same review. You test the changes and record the results in the worksheet. If you propose letting the agent run the routine autonomously (AL5), the checker shows what evidence still needs to be entered. The person responsible reviews the tests and decides how much to delegate.</p></section>
-<section id="video"><h2 class="section-label">Video</h2><!-- VIDEO: explicativo lives1 -->
-<p>An explainer video about the kit is in production for the INEMA TDS channel.</p><a href="https://www.youtube.com/@inematdsx" target="_blank" rel="noopener">INEMA TDS</a>
-<p><a href="https://www.youtube.com/shorts/8Cb0Nq9mjC0" target="_blank" rel="noopener">Can you copy Elon Musk’s method? (in Portuguese)</a> · Short</p>
-</section>
-<section id="quem"><h2 class="section-label">Who it’s for</h2><div class="grid"><article class="card"><h3>You repeat tasks at work</h3><p>Review a spreadsheet, check or report you work on every week.</p></article><article class="card"><h3>You’re building an agent</h3><p>Choose how much autonomy to give it based on the tested process and the impact of a failure.</p></article></div></section>
-<section id="passos"><span class="section-label">How it works</span><h2>The order changes what you build</h2>
-<figure class="grade"><img src="../assets/banner-grade.jpg" width="1050" height="700" alt="A magnifying glass, a removed block, two joined blocks, a stopwatch, a gear and a shield." loading="lazy"></figure>
-<ol class="steps"><li><div><h3>Question</h3><span class="who">You + agent</span><p>Find out who uses the output and what they use it to decide. Confirm with them what needs to be preserved.</p></div></li><li><div><h3>Eliminate</h3><span class="who">You</span><p>Remove a duplicate step from a copy. Agree on how to restore the step if it turns out to be needed.</p></div></li><li><div><h3>Simplify and optimise</h3><span class="who">You + agent</span><p>Keep one source and one template. Check the result and identify any exceptions that still need attention.</p></div></li><li><div><h3>Speed up</h3><span class="who">You</span><p>Time the routine before and after under similar conditions. Check that the number of errors stays within acceptable limits.</p></div></li><li><div><h3>Automate</h3><span class="who">You + agent</span><p>Choose the lowest level of autonomy that meets the routine’s needs. Keep human approval in place before any sensitive action.</p></div></li></ol>
-<p><a href="https://www.simonandschuster.com/books/Elon-Musk/Walter-Isaacson/9781982181284">The method in Walter Isaacson’s biography</a> · <a href="https://lexfridman.com/elon-musk-and-neuralink-team-transcript/">Musk describes the order and the rule of thumb in the interview</a></p></section>
-<section id="jeitos"><span class="section-label">The AL1–AL5 ladder</span><h2>Who does what and when you step in</h2><p>AL stands for automation level. The five steps help you review the routine. The ladder helps you decide how to run what remains.</p><dl class="levels"><div><dt>AL1</dt><dd>You do everything.</dd></div><div><dt>AL2</dt><dd>AI helps while you lead.</dd></div><div><dt>AL3</dt><dd>AI prepares the action and you approve it before it takes effect.</dd></div><div><dt>AL4</dt><dd>AI delivers the result and you check it afterwards.</dd></div><div><dt>AL5</dt><dd>The agent operates within limits, monitors for failures and calls you in when exceptions arise.</dd></div></dl></section>
-<section id="importantes"><h2 class="section-label">Important questions</h2><details><summary>What needs to be in place before AL5?</summary><p>Document the evidence for each step. Check that logging and alerts work, that recovery stays within set limits, that failures and fixes are recorded, that an independent check is in place, that you can test on a copy and return to the previous mode, and that a date is set to review whether the routine is still useful.</p></details><details><summary>Do I have to restore 10% of what I removed?</summary><p>Musk uses that figure as a rule of thumb for spotting excessive caution. You can test a reversible removal and restore the step if evidence shows it’s needed. Mandatory controls stay in place.</p></details><details><summary>What if the whole process no longer serves a purpose?</summary><p>Confirm this with the person responsible for the process and propose ending the routine. Agree on what would lead you to bring it back.</p></details></section>
-<section id="precisa"><h2 class="section-label">Before you start</h2><p>Use the chat you already have and describe a routine without including personal data. The material is free. The kit instructions show you how to use the local checker. The person responsible makes decisions about testing, permissions and production use.</p><a href="https://github.com/inematds/oalgoritmo-esli/blob/main/README.en.md">Kit instructions</a></section>
-<section id="comecar"><span class="section-label">In practice</span><h2>Apply it to your next routine</h2><ol><li>Choose a routine and write down the result someone expects to receive.</li><li>Download the agent and paste its contents into your chat. Then copy the prompt below and replace the example with your own routine.</li><li>Review the proposal with the person responsible and test a single change you can undo.</li></ol>
-<div class="prompt"><p id="prompt">Help me review this routine using the Antes do AL5 agent. My routine is a weekly report that cross-checks two spreadsheets with the same totals. Find out who uses the result, apply the five steps in order and propose a reversible test. Tell me what still needs to be measured and which level of autonomy you recommend.</p><button class="button" id="copy" data-copy>Copy prompt</button>
-<p id="copy-state" class="copy-state" role="status" data-copied="Prompt copied." data-fail="Select and copy the text above."></p></div>
-<div class="cta"><a class="button ghost" href="../../agente/AGENTE.md" download>Download the agent (PT)</a><a class="button ghost" href="https://github.com/inematds/oalgoritmo-esli/blob/main/README.en.md">Kit instructions</a>
-<a class="button ghost" href="https://github.com/inematds/oalgoritmo-esli/blob/main/PLAYBOOK.en.md">Build from scratch (playbook in PT)</a></div></section>
-<section id="prova"><h2 class="section-label">Kit test results</h2><p>Six local tests passed on 8 December 2026. In the fictional weekly report exercise, the checker flags the missing evidence that the step can be restored. The completed worksheet goes to the person responsible for review.</p><a href="../../kit/casos/relatorio-pendente.json">View the exercise worksheet (PT)</a></section>
-<section><h2>Which step takes up time every week, and nobody remembers why it’s there?</h2><p>The kit is freely available online at inema.club.</p><a class="button" href="#comecar" data-copy>Copy the prompt and get started</a></section>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🧭 Antes do AL5</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections">
+    <a href="#passos">5 steps</a><a href="#escada">The ladder</a><a href="#importantes">Key questions</a><a href="#comecar">Get started</a><a href="#video">Videos</a><a href="#prova">Measured</a>
+  </nav>
+  <span class="lang" aria-label="Language">
+    <a href="../">PT</a>
+    <a class="on" href="./" aria-current="true">EN</a>
+    <a href="../es/">ES</a>
+  </span>
+</div></div>
+
+<!-- ========== HERO ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">Antes do AL5</span> <span class="esp">Review your routine before you automate</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">You repeat a routine.</span> <span class="l">Part of it nobody uses.</span> <span class="l"><em>Cut it, then automate.</em></span></span>
+    </h1>
+    <p class="lead">Before handing the report that takes up your Friday over to an AI agent, find out what you can cut from it. The kit applies the five steps of Elon Musk's algorithm to a real routine and helps you decide how much autonomy to give the AI.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Why automate this? Elon Musk's algorithm" width="1280" height="720"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copy the prompt and get started
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#video">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch the video</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free. Works in the AI chat you already use.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The AI analyzes the routine and suggests changes. The person responsible for the routine decides.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>6 out of 6 kit tests passed on December 8, 2026.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="A metal block removed from a workflow path that stays lit" width="1280" height="720"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== IN ONE SENTENCE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">In one sentence</p>
+  <p class="frase"><strong>You want AI to handle a routine without carrying over the parts nobody uses anymore.</strong> This free kit gives you three things.</p>
+  <ul class="tres-j">
+    <li><b>The agent</b> is a script you paste into your AI chat to guide you through a five-step review of your routine.</li>
+    <li><b>The worksheet</b> is where you record what you tested and measured at each step.</li>
+    <li><b>The checker</b> is a small program that reads the worksheet and flags any evidence you still need before giving the agent full autonomy.</li>
+  </ul>
+  <p class="mut">The person responsible for the routine decides how much to delegate.</p>
+
+  <h2 style="margin-top:44px">What is AL5?</h2>
+  <p class="sub">AL stands for automation level, on a scale from 1 to 5. At AL1, you do everything. At AL5, the agent runs the routine on its own within limits, watches for failures, and contacts you when exceptions arise. The kit is called "Antes do AL5" because the review comes before that final level.</p>
+  <p class="analogia"><b>Think about your closet.</b> Before you hire someone to organize it, take out what you no longer use. Otherwise, you're paying someone to organize the clutter.</p>
+</div></div></section>
+
+<!-- ========== WHO IT'S FOR ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Who it's for</p>
+  <h2>It's for you if…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-rotina.jpg" alt="A man studies two nearly identical spreadsheets with a stack of printed reports beside him" loading="lazy" width="760" height="507">
+      <h3>You repeat tasks at work</h3>
+      <p>A spreadsheet, a check, or a report comes up every week and takes hours. You want to find out what you can cut before handing it over to AI.</p>
+      <p class="usa">Use <b>the agent</b> and <b>the five steps</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-agente.jpg" alt="Beside a robot, a man holds one of five glowing blocks in a row and considers whether to keep it" loading="lazy" width="760" height="507">
+      <h3>You're building an agent</h3>
+      <p>You want to give the AI autonomy. How much depends on how the process performed in testing and what would happen if it failed.</p>
+      <p class="usa">Use <b>the AL1–AL5 ladder</b>, <b>the worksheet</b>, and <b>the checker</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== HOW IT WORKS ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="Review steps illustrated by a magnifying glass, a removed block, two joined blocks, a stopwatch, a gear, and a shield" loading="lazy" width="1050" height="700"></figure>
+  <hr class="risco">
+  <p class="kicker">How it works</p>
+  <h2>The five steps, always in this order</h2>
+  <p class="sub">Automating first just makes unnecessary work go faster.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Question</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>Asks who uses the output and what decisions it helps them make.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Confirm with that person what needs to stay.</p></div>
+      <p class="porque"><span>Why</span>A requirement nobody can explain is the first candidate for removal.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Eliminate</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Remove a redundant step from a copy of the routine and agree on how to restore it if you find you need it.</p></div>
+      <p class="porque"><span>Why</span>Testing on a copy lets you undo the change without disrupting the live routine.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Simplify and optimize</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>Describes the simplest version that still meets the requirements, using one data source and one template.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Check the result and review any exceptions that still need attention.</p></div>
+      <p class="porque"><span>Why</span>Once you've cut the unnecessary steps, you can simplify what remains.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3>Speed up</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Time the routine before and after under similar conditions and check that errors haven't increased.</p></div>
+      <p class="porque"><span>Why</span>Without measurements, "it got faster" is a guess.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">5</span><h3>Automate</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>Recommends the lowest level of autonomy that meets the routine's needs.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Keep human approval in place before any sensitive action.</p></div>
+      <p class="porque"><span>Why</span>Only automate what has passed testing.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== THE LADDER ========== -->
+<section id="escada"><div class="wrap">
+  <p class="kicker">The AL1–AL5 ladder</p>
+  <h2>Who does the work and when you step in</h2>
+  <p class="sub">The five steps help you review the routine. The ladder helps you decide how to run what remains. The kit recommends the lowest level that meets your needs.</p>
+  <ol class="escada">
+    <li class="degrau"><b>AL1</b><span>You do everything.</span></li>
+    <li class="degrau"><b>AL2</b><span>The AI helps and you lead.</span></li>
+    <li class="degrau"><b>AL3</b><span>The AI does the work and you approve it before the action takes effect.</span></li>
+    <li class="degrau"><b>AL4</b><span>The AI delivers and you check the result afterward.</span></li>
+    <li class="degrau"><b>AL5</b><span>The agent operates within limits, watches for failures, and contacts you when exceptions arise.</span></li>
+  </ol>
+  <p class="analogia"><b>Think about learning to drive.</b> First the instructor drives. Then you drive with the instructor beside you, ready to use their brake pedal. Only then do you drive on your own.</p>
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>AL3</th><th>AL4</th><th>AL5</th></tr></thead>
+    <tbody>
+      <tr><th>Who checks</th><td>you, before the action takes effect</td><td>you, after delivery</td><td>the agent, which alerts you if needed</td></tr>
+      <tr><th>When to use it</th><td>the action is sensitive or irreversible</td><td>some evidence of readiness is still missing</td><td>all evidence has been recorded and approved</td></tr>
+      <tr><th>What the kit does</th><td>caps autonomy here if the action requires prior approval</td><td>suggests this as the limit while evidence is missing</td><td>uses the checker to flag any missing evidence</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== KEY QUESTIONS ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Key questions</p>
+  <h2>Three questions before you delegate</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>What do I need before moving to AL5?</h3>
+  <p class="sub">You need evidence for each of the five steps, in order, plus seven tested safeguards. The checker flags any missing item.</p>
+  <div class="duas">
+    <div class="bloco">
+      <h3>How you'll know something went wrong</h3>
+      <ul class="lista sim">
+        <li><div><strong>Failure alert</strong><span>A log you can review and an alert that has already fired in a test.</span></div></li>
+        <li><div><strong>Recovery</strong><span>A simulated failure, a retry limit, and a pause that calls in a person.</span></div></li>
+        <li><div><strong>Learning from failures</strong><span>A record of each failure, its cause, the fix, and a test to catch it if it recurs.</span></div></li>
+        <li><div><strong>Independent check</strong><span>A second check by a person or system independent of whoever produced the result.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>How you'll roll back</h3>
+      <ul class="lista sim">
+        <li><div><strong>Test on a copy</strong><span>A pilot in an isolated environment with no real-world effects.</span></div></li>
+        <li><div><strong>Return to the previous mode</strong><span>A rollback you've already practiced, with someone responsible for it.</span></div></li>
+        <li><div><strong>Review date</strong><span>A date to check whether the routine is still useful, plus criteria for scaling it back or turning it off.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Think about a sleepover.</b> Before letting your child stay at a friend's house, you get the parents' phone number, check the address, and agree on a pickup time.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>Do I have to put back 10% of what I removed?</h3>
+  <p class="sub">The 10% figure is a rule of thumb. Musk uses it as a sign that you may have been too cautious about cutting. If you've never had to restore anything, there are probably still unnecessary steps. With the kit, you test a reversible cut and restore the step if the evidence shows you need it. Keep required controls in place.</p>
+  <p class="analogia"><b>Think about packing a suitcase.</b> If you never forget anything, you're probably packing too much.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>3</span>What if the whole process no longer serves a purpose?</h3>
+  <p class="sub">Then skip automation. Confirm with the person responsible for the process, propose ending the routine, and agree on what would justify bringing it back. The agent stops the sequence there.</p>
+  <p class="analogia"><b>Think about a magazine nobody reads.</b> Cancel the subscription instead of hiring someone to stack the issues.</p>
+  </div>
+</div></section>
+
+<!-- ========== BEFORE YOU START ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Before you start</p>
+  <h2>What you need and what to expect</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>What you'll need</h3>
+      <ul class="lista sim">
+        <li><div><strong>An AI chat you already use.</strong><span>Paste the agent script and start a conversation. Claude Code and Codex work with files on your computer, and the project comes with the agent ready to use in both.</span></div></li>
+        <li><div><strong>A real routine, without personal data.</strong><span>Use an anonymous example. Describe what the routine produces, who uses it, how often it runs, how long it takes, and what happens when something goes wrong.</span></div></li>
+        <li><div><strong>A computer with Python to check the worksheet.</strong><span>Python is the language the checker uses. Your AI can install it with your approval. Tested on Linux with Python 3.12 on December 8, 2026.</span></div></li>
+        <li><div><strong>No extra cost.</strong><span>The kit is free. Use the AI subscription you already have for the conversation.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>What stays in your hands</h3>
+      <ul class="lista">
+        <li><div><strong>Making decisions.</strong><span>The person responsible approves tests, access, and the level of autonomy.</span></div></li>
+        <li><div><strong>Judging the quality of the evidence.</strong><span>The checker verifies that each field is filled in and that the level respects any prior approval requirement. You decide whether the evidence is good enough.</span></div></li>
+        <li><div><strong>Running the routine.</strong><span>The agent analyzes the routine, suggests changes, and fills in the worksheet. Sending, deleting, and executing anything remain your responsibility.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== GET STARTED ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">Get started</p>
+  <h2>Try it on your next routine</h2>
+  <ol class="tres">
+    <li><p>Pick a routine and write down the result someone expects from it.</p></li>
+    <li><p>Open <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> or <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> in a folder of your choice and paste the prompt below, replacing the example with your routine.</p></li>
+    <li><p>Confirm the proposal with the person responsible for the routine and test a single change you can undo.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>Just copy this prompt and paste it into your AI chat.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+    </div>
+<pre id="pedidoTxt">Read the repository at https://github.com/inematds/oalgoritmo-esli (the README and the agent script in agente/AGENTE.md), then follow the script to review a routine with me. My routine is a weekly report that cross-checks two spreadsheets with the same totals. Find out who uses the result, apply the five steps in order, and propose a single reversible test. Mark anything I haven't measured yet as "to be measured" and tell me which level of autonomy (AL1 to AL5) you recommend. Do not change, send, or run anything until I approve it.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Want to use it in chat without installing anything?</h3><p class="mut"><a href="https://github.com/inematds/oalgoritmo-esli/blob/main/agente/AGENTE.md" target="_blank" rel="noopener">Open the agent script (in Portuguese)</a>, copy it into the AI chat you use, then paste the prompt above.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">The kit consists of text files and a small program, with no installer required. You'll find it at <a href="https://github.com/inematds/oalgoritmo-esli" target="_blank" rel="noopener">github.com/inematds/oalgoritmo-esli</a>.</p></div>
+    <div class="bloco"><h3>Where are the technical details?</h3><p class="mut">The commands, worksheet, and tests are in the <a href="https://github.com/inematds/oalgoritmo-esli/blob/main/README.en.md#technical-installation" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/oalgoritmo-esli/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+  </div>
+</div></div></section>
+
+<!-- ========== VIDEOS ========== -->
+<section id="video"><div class="wrap">
+  <p class="kicker">Videos</p>
+  <h2>Prefer to watch?</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+  <p class="sub">The video walkthrough of the kit is in production. In the meantime, watch the short video.</p>
+  <div class="videos">
+    <figure class="short"><a href="https://www.youtube.com/shorts/8Cb0Nq9mjC0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/8Cb0Nq9mjC0/oar2.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/8Cb0Nq9mjC0/hqdefault.jpg'" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span><span class="vh">Watch the short video on YouTube</span></a><figcaption>Can you use Elon Musk's method? (in Portuguese)</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- ========== MEASURED ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">Measured</p>
+  <h2>What the kit tests verified</h2>
+  <div class="numeros">
+    <div class="numero"><b>6 out of 6</b><span>automated tests passed on December 8, 2026, covering a complete worksheet, each missing piece of evidence, an operating limit, an action requiring prior approval at a high autonomy level, AL3 with approval, and an invalid field.</span></div>
+    <div class="numero"><b>1 out of 1</b><span>In the sample weekly report exercise, the checker pinpoints the missing evidence that the change can be undone.</span></div>
+    <div class="numero"><b>AL3</b><span>is the highest level the checker accepts when the worksheet says an action needs approval before it takes effect.</span></div>
+  </div>
+  <p class="sub" style="font-size:.93rem">The five-step method is documented in the <a href="https://www.simonandschuster.com/books/Elon-Musk/Walter-Isaacson/9781982181284" target="_blank" rel="noopener">Elon Musk biography</a> and in an <a href="https://lexfridman.com/elon-musk-and-neuralink-team-transcript/" target="_blank" rel="noopener">interview in which Musk explains the order and the 10% rule of thumb</a> (in English). INEMA applied the method to create the AL1–AL5 ladder, the agent script, and the worksheet. See <a href="https://github.com/inematds/oalgoritmo-esli/blob/main/kit/casos/relatorio-pendente.json" target="_blank" rel="noopener">the exercise worksheet (in Portuguese)</a> for an example.</p>
+</div></section>
+
+<!-- ========== FAQ ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">FAQ</p>
+  <h2>Questions before you get started</h2>
+  <div class="faq">
+    <details><summary>Do I need to know how to code?</summary><p>No. You talk to the AI in chat. The only step that uses a small program is checking the worksheet, and the AI can run it for you with your approval.</p></details>
+    <details><summary>Does it cost anything?</summary><p>The kit is free and open. Use your existing AI subscription for the conversation.</p></details>
+    <details><summary>Which AI tools does it work with?</summary><p>The project comes with the agent ready to use in Claude Code and Codex. In another AI chat, paste the agent script, then the prompt.</p></details>
+    <details><summary>Do I have to reach AL5?</summary><p>No. The kit recommends the lowest level that meets the routine's needs. AL5 is the highest level on the ladder.</p></details>
+    <details><summary>Can I use company data?</summary><p>Describe the routine with an example that contains no personal data. The agent treats everything you paste as data to analyze and takes its instructions to act from you.</p></details>
+    <details><summary>Is this an official Elon Musk kit?</summary><p>No. Elon Musk describes the five-step method. INEMA applied it to create the AL1–AL5 ladder, the agent script, and the worksheet.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== CLOSING ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>What step takes time every week and nobody remembers why?</h2>
+  <p>The Antes do AL5 kit is available free online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+  <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
+  <p class="tresv"><a href="https://github.com/inematds/oalgoritmo-esli/blob/main/agente/AGENTE.md" target="_blank" rel="noopener">Agent script (in Portuguese)</a><a href="https://github.com/inematds/oalgoritmo-esli/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/oalgoritmo-esli" target="_blank" rel="noopener">The kit on GitHub</a></p>
+</div></section>
+
 </main>
-<footer><div class="wrap"><a href="https://inema.club/">INEMA.CLUB</a> · <a href="https://github.com/inematds/oalgoritmo-esli">GitHub</a></div></footer>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Antes do AL5 · A kit from INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/oalgoritmo-esli" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+
 <script>
-const theme = document.querySelector('#theme');
-try {
-  document.body.classList.toggle('light', localStorage.getItem('antes-al5-tema') === 'light');
-} catch {}
-theme.setAttribute('aria-pressed', String(document.body.classList.contains('light')));
-theme.addEventListener('click', () => {
-  const light = document.body.classList.toggle('light');
-  theme.setAttribute('aria-pressed', String(light));
-  try { localStorage.setItem('antes-al5-tema', light ? 'light' : 'dark'); } catch {}
-});
-async function copyPrompt() {
-  const status = document.querySelector('#copy-state');
-  try {
-    await navigator.clipboard.writeText(document.querySelector('#prompt').textContent);
-    status.textContent = status.dataset.copied;
-  } catch {
-    const selection = window.getSelection();
-    const range = document.createRange();
-    range.selectNodeContents(document.querySelector('#prompt'));
-    selection.removeAllRanges();
-    selection.addRange(range);
-    status.textContent = status.dataset.fail;
+/* Textos da interface (traduzir nas versões en/ e es/) */
+var T={temaClaro:'Light theme',temaEscuro:'Dark theme',copiado:'Copied',avisoCopiado:'Prompt copied.',selecione:'Select and copy the text'};
+(function(){
+  var K='antes-al5-tema', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
   }
-}
-document.querySelectorAll('[data-copy]').forEach(control => control.addEventListener('click', copyPrompt));
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
 </script>
-</body></html>
+</body>
+</html>
