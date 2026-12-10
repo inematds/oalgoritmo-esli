@@ -24,7 +24,7 @@ Full guide (landing page + step by step): **https://inematds.github.io/oalgoritm
 
 ## Where the method comes from
 
-Walter Isaacson describes the five-step method in his biography *Elon Musk*. In this kit, INEMA’s AL1–AL5 scale helps you choose the level of autonomy. The walkthrough and readiness checklist show how we apply the method in practice.
+In this kit, INEMA’s AL1–AL5 scale helps you choose the level of autonomy. The walkthrough and readiness checklist show how we apply the method in practice.
 
 ## The process from start to finish
 

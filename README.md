@@ -24,7 +24,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/oalgoritmo
 
 ## De onde vem o método
 
-O método dos cinco passos é descrito por Walter Isaacson na biografia *Elon Musk*. Neste kit, a escada INEMA AL1–AL5 orienta a escolha da autonomia. O roteiro e a ficha de prontidão são a nossa aplicação prática.
+Neste kit, a escada INEMA AL1–AL5 orienta a escolha da autonomia. O roteiro e a ficha de prontidão são a nossa aplicação prática.
 
 ## O processo, do início ao fim
 
