@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "Hx6cUF6crA4",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "O método de Elon Musk para cortar o trabalho inútil",
+   "data": "2026-12-18",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
+   "id": "8Cb0Nq9mjC0",
+   "titulo": "Pode copiar o modelo do algoritmo do Elon Musk? #shorts",
+   "data": "2026-12-09",
+   "canal": "",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  }
+ ]
+}
