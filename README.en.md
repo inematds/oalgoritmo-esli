@@ -18,7 +18,7 @@ The person responsible for the routine decides how much to delegate.
 
 Full guide (landing page + step by step): **https://inematds.github.io/oalgoritmo-esli/guia/en/** · [Playbook](PLAYBOOK.en.md) · [Agent](agente/AGENTE.md) (in Portuguese)
 
-🎬 The kit's explainer video is in production. Short already published (in Portuguese):
+🎬 The kit's explainer video (in Portuguese): [Elon Musk's Algorithm](https://www.youtube.com/watch?v=Hx6cUF6crA4). Short:
 
 - Can you copy Elon Musk’s method? · [Watch the Short](https://www.youtube.com/shorts/8Cb0Nq9mjC0)
 

@@ -18,7 +18,7 @@ La persona responsable de la rutina decide hasta dónde delegar.
 
 Guía completa (landing + paso a paso): **https://inematds.github.io/oalgoritmo-esli/guia/es/** · [Playbook](PLAYBOOK.es.md) · [Agente](agente/AGENTE.md) (en portugués)
 
-🎬 El video explicativo del kit está en producción. Video corto ya publicado (en portugués):
+🎬 Video explicativo del kit (en portugués): [El algoritmo de Elon Musk](https://www.youtube.com/watch?v=Hx6cUF6crA4). Video corto:
 
 - ¿Se puede copiar el método de Elon Musk? · [Ver el Short](https://www.youtube.com/shorts/8Cb0Nq9mjC0)
 

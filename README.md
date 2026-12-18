@@ -18,7 +18,7 @@ Quem decide até onde delegar é a pessoa que responde pela rotina.
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/oalgoritmo-esli/guia/** · [Playbook](PLAYBOOK.md) · [Agente](agente/AGENTE.md)
 
-🎬 O vídeo explicativo do kit está em produção. Vídeo curto já publicado:
+🎬 Vídeo explicativo do kit: [O Algoritmo de Elon Musk](https://www.youtube.com/watch?v=Hx6cUF6crA4). Vídeo curto:
 
 - Dá para copiar o método de Elon Musk? · [Assistir ao Short](https://www.youtube.com/shorts/8Cb0Nq9mjC0)
 
